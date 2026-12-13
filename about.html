@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании — СК «СПЕЦ»</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">СК «СПЕЦ»</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="navbar-nav"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="navbar-nav"><a class="nav-link active" href="about.html">О компании</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="services.html">Услуги</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="projects.html">Объекты</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="mb-4">О компании СК «СПЕЦ»</h1>
+        
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <p class="lead">Строительная компания «СПЕЦ» основана с целью внедрения современных цифровых и инженерных решений в строительную отрасль Астраханского региона.</p>
+                <p>Мы специализируемся на монолитном строительстве, строгом лабораторном контроле качества бетонных работ и соблюдении регламентов твердения бетона с учетом климатических условий. Наши принципы — безопасность, долговечность конструкций и прозрачная отчетность перед заказчиком.</p>
+                <span class="badge bg-primary fs-6 me-2">10+ лет опыта</span>
+                <span class="badge bg-secondary fs-6">50+ объектов</span>
+            </div>
+            <div class="col-lg-6">
+                <img src="images/about-team.jpg" class="img-fluid rounded shadow" alt="Инженерно-технический состав СК СПЕЦ на строительном объекте">
+            </div>
+        </div>
+
+        <!-- Accordion компонент -->
+        <h2 class="mb-3">Часто задаваемые вопросы</h2>
+        <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                        Как осуществляется контроль качества бетона?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Каждая партия бетонной смеси проходит входной контроль. На объекте отбираются контрольные образцы-кубы, которые испытываются в собственной сертифицированной лаборатории в возрасте 7 и 28 суток.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                        Какие документы предоставляются заказчику?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Заказчик получает полный комплект исполнительной документации, акты скрытых работ, паспорта качества на материалы и лабораторные протоколы испытаний бетона.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                        Работаете ли вы в зимних условиях?
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Да, при отрицательных температурах мы применяем технологии электропрогрева бетона, противоморозные добавки и организуем постоянный термометрический контроль.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 СК «СПЕЦ». Все права защищены.</p>
+            <p class="small text-muted mb-0">Автор: Студент строительного вуза</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

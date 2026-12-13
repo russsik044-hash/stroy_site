@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СК «СПЕЦ» — Строительство и контроль качества</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">СК «СПЕЦ»</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="navbar-nav"><a class="nav-link active" href="index.html">Главная</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="about.html">О компании</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="services.html">Услуги</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="projects.html">Объекты</a></li>
+                    <li class="navbar-nav"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Alert компонент -->
+    <div class="container my-3">
+        <div class="alert alert-info alert-dismissible fade show mb-0" role="alert">
+            <strong>Внимание!</strong> Открыт набор новых объектов на летний строительный сезон 2026 года. Действуют скидки на лабораторные испытания бетона!
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <!-- Carousel компонент -->
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/hero-bg.jpg" class="d-block w-100 carousel-img" alt="Современная строительная площадка СК СПЕЦ">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h2>Надежное строительство полного цикла</h2>
+                    <p>Возводим промышленные и жилые объекты с соблюдением строгих стандартов качества.</p>
+                    <a href="services.html" class="btn btn-primary">Узнать больше</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/lab-1.jpg" class="d-block w-100 carousel-img" alt="Лабораторный контроль и испытания бетонных образцов">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h2>Лабораторный контроль бетона</h2>
+                    <p>Проверка прочности, подвижности смеси и климатических условий твердения.</p>
+                    <a href="services.html" class="btn btn-primary">Наши услуги</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/project-1.jpg" class="d-block w-100 carousel-img" alt="Сданные строительные объекты компании">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h2>Более 10 лет на рынке</h2>
+                    <p>Десятки успешно реализованных проектов по всей Астраханской области.</p>
+                    <a href="projects.html" class="btn btn-primary">Смотреть объекты</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Основной контент (Сетка Bootstrap + Карточки) -->
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold">Строительная компания «СПЕЦ»</h1>
+            <p class="lead text-muted">Интеграция передовых технологий контроля качества и монолитного строительства</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/service-1.jpg" class="card-img-top" alt="Монолитные работы и заливка бетона">
+                    <div class="card-body">
+                        <h5 class="card-title">Монолитные работы</h5>
+                        <p class="card-text">Профессиональное возведение железобетонных конструкций любой сложности с использованием сертифицированных смесей.</p>
+                        <a href="services.html" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/service-2.jpg" class="card-img-top" alt="Лабораторные испытания образцов бетона">
+                    <div class="card-body">
+                        <h5 class="card-title">Контроль твердения <span class="badge bg-success">Новинка</span></h5>
+                        <p class="card-text">Автоматизированный учет времени жизнебетонной смеси и контроль прочности образцов в лаборатории.</p>
+                        <a href="services.html" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="images/project-2.jpg" class="card-img-top" alt="Готовый жилой комплекс">
+                    <div class="card-body">
+                        <h5 class="card-title">Генеральный подряд</h5>
+                        <p class="card-text">Полный комплекс услуг от проектирования и подготовки площадки до сдачи объекта под ключ.</p>
+                        <a href="services.html" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 СК «СПЕЦ». Все права защищены.</p>
+            <p class="small text-muted mb-0">Автор: Студент строительного вуза</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
